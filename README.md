@@ -1,10 +1,21 @@
 <p align="center"><img src="assets/icons/cookie_pixel.png" width="96" alt="翻译器"></p>
 
-# 饼饼的开刃作
+# 饼饼的开刃作 (Kairenzuo)
 
 Windows 桌面中英互译小工具。按 `Ctrl + 空格` 唤出小窗，输入中文或英文，立刻给出释义、音标、近音汉字、可直接复制的回复话术和缩写版，方便在聊天窗口里快速回消息。
 
 - 作者：Solivine　·　平台：Windows 10 / 11（自带 .NET Framework 4.x，不用另装运行库）　·　界面：C# WinForms 源码，无第三方库
+
+## English
+
+Kairenzuo is a lightweight Windows desktop translator for Chinese ⇄ English chat. Press `Ctrl + Space` anywhere to pop up a small window, type Chinese or English, and get definitions, phonetics, near-sound pronunciation hints, ready-to-copy reply phrasing, and chat-style abbreviations — built for replying quickly in messaging apps without leaving the conversation.
+
+- **Platform:** Windows 10 / 11, .NET Framework 4.x (preinstalled, no extra runtime)
+- **Stack:** C# WinForms, no third-party libraries
+- **Backend:** bring your own API key — DeepSeek by default, or any OpenAI-compatible provider (Kimi/Moonshot, Qwen/DashScope compatible mode, Zhipu, SiliconFlow, OpenRouter, …). Your key is stored only on your own machine.
+- **Download:** grab `translator-1.0.0.exe` from [Releases](https://github.com/xiaobinggan94-debug/kairenzuo/releases/latest), double-click to run, paste your API key on first launch.
+- **Build from source:** see [docs/BUILD.md](docs/BUILD.md) — one command.
+- **License:** [MIT](LICENSE)
 
 ## 下载就能用
 
@@ -17,15 +28,4 @@ Windows 桌面中英互译小工具。按 `Ctrl + 空格` 唤出小窗，输入�
 
 ## 许可
 
-[PolyForm Noncommercial License 1.0.0](LICENSE)（SPDX 标识：`PolyForm-Noncommercial-1.0.0`）
-
-**源码开放，但不是 OSI 定义的那种「开源」**——这一版许可禁止商业用途，所以严格说是 source-available。说人话就是：
-
-| 你想干什么 | 行不行 |
-|---|---|
-| 自己用、拆开改、拷给朋友 | 可以，不用问 |
-| 发到博客 / 论坛 / 群里，注明出处 | 可以 |
-| 拿去卖、做成付费服务、塞进商用产品、在公司里当生产工具跑 | 不行 |
-| 就想要商用授权 | 开个 Issue 找作者谈 |
-
-仓库页面右上角可能把这个许可显示成 `Other` / `NOASSERTION`，那是 GitHub 的自动识别库不认识 PolyForm，不是你没写许可——以本文件和 [LICENSE](LICENSE) 全文为准。
+[MIT License](LICENSE) — 随便用、随便改、商用也行，保留版权声明即可。
